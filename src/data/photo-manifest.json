@@ -1750,6 +1750,142 @@
           "height": 1920
         }
       ]
+    },
+    {
+      "src": "/images/home/DSC02763.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02763.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02763-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02769.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02769.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02769-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02798.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02798.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02798-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02823.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02823.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02823-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02854.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02854.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02854-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02861.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02861.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02861-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02867.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02867.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02867-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/DSC02869.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/DSC02869.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/DSC02869-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
     }
   ],
   "prestations": {
