@@ -9,7 +9,7 @@ export const printFormats = [
 export type PrintFormat = (typeof printFormats)[number];
 export type PrintFormatId = PrintFormat["id"];
 
-export const salePriceMultiplier = 2.25;
+export const salePriceMultiplier = 2.5;
 
 export const printPaper: {
   name: string;
@@ -21,10 +21,10 @@ export const printPaper: {
     "Papier mat 100 % coton, au blanc éclatant et au grain fin. Édition limitée à 30 exemplaires.",
   pricesEuros: {
     "20x30": 13.67,
-    "30x45": null,
-    "40x60": null,
-    "50x75": null,
-    "60x90": null,
+    "30x45": 23.90,
+    "40x60": 38.23,
+    "50x75": 56.64,
+    "60x90": 79.14,
   },
 };
 
