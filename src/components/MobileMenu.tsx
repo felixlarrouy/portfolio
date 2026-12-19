@@ -14,6 +14,7 @@ export function MobileMenu() {
   const isGalleries = pathname === "/galleries" || pathname.startsWith("/galleries/");
   const isPrestations = pathname === "/prestations" || pathname.startsWith("/prestations/");
   const isAbout = pathname === "/about";
+  const isPrints = pathname === "/tirages";
 
   const closeMenu = () => setOpen(false);
 
@@ -64,6 +65,15 @@ export function MobileMenu() {
               className={`text-3xl font-semibold hover:opacity-60 ${isGalleries ? "underline decoration-1 underline-offset-4" : ""}`}
             >
               Galeries photos
+            </Link>
+
+            <Link
+              href="/tirages"
+              onClick={closeMenu}
+              aria-current={isPrints ? "page" : undefined}
+              className={`text-3xl font-semibold hover:opacity-60 ${isPrints ? "underline decoration-1 underline-offset-4" : ""}`}
+            >
+              Tirages
             </Link>
 
             <div className="flex flex-col items-center gap-5">

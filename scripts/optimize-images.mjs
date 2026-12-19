@@ -26,7 +26,7 @@ import sharp from "sharp";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.join(__dirname, "..");
-const ORIGINAL_IMAGE_OUTPUT_DIRECTORIES = ["home", "galleries"];
+const ORIGINAL_IMAGE_OUTPUT_DIRECTORIES = ["home", "galleries", "tirages"];
 
 function parseArgs(argv) {
   const dryRun = argv.includes("--dry-run");

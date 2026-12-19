@@ -44,4 +44,7 @@ next-env.d.ts
 /public/images/
 /public/images-thumbnails/
 /public/FL_logo.png
-/images-original/
+/images-original/*
+!/images-original/tirages/
+/images-original/tirages/*
+!/images-original/tirages/.gitkeep

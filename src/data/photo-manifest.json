@@ -2007,6 +2007,76 @@
       ]
     }
   ],
+  "tirages": [
+    {
+      "src": "/images/tirages/ambrevetta.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/ambrevetta.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/ambrevetta-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/gorafe.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/gorafe.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/gorafe-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/roche-parstire.webp",
+      "width": 2048,
+      "height": 1365,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/roche-parstire.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/roche-parstire-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/skieur.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/skieur.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/skieur-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    }
+  ],
   "prestations": {
     "communication-entreprise": [
       {

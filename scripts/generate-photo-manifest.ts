@@ -18,6 +18,7 @@ type Photo = {
 
 type Manifest = {
   home: Photo[];
+  tirages: Photo[];
   prestations: Record<string, Photo[]>;
 } & Record<string, Photo[] | Record<string, Photo[]>>;
 
@@ -85,7 +86,7 @@ function generateManifest() {
     throw new Error("Missing required image directory: public/images");
   }
 
-  const manifest: Manifest = { home: [], prestations: {} };
+  const manifest: Manifest = { home: [], tirages: [], prestations: {} };
 
   // Home
   const homeDir = path.join(imagesRoot, "home");
@@ -101,6 +102,17 @@ function generateManifest() {
     path.join(thumbnailsRoot, "home"),
     "/images-thumbnails/home",
   );
+
+  const printsDir = path.join(imagesRoot, "tirages");
+  if (fs.existsSync(printsDir) && fs.statSync(printsDir).isDirectory()) {
+    manifest.tirages = getPhotos(
+      printsDir,
+      "/images/tirages",
+      path.join(thumbnailsRoot, "tirages"),
+      "/images-thumbnails/tirages",
+      (file) => file.toLowerCase().endsWith(".webp"),
+    );
+  }
 
   // Validate declared galleries before collecting any entries.
   const galleriesDir = path.join(imagesRoot, "galleries");

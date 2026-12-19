@@ -13,6 +13,7 @@ export function HeaderNav() {
   const isGalleries = pathname === "/galleries" || pathname.startsWith("/galleries/");
   const isPrestations = pathname === "/prestations" || pathname.startsWith("/prestations/");
   const isAbout = pathname === "/about";
+  const isPrints = pathname === "/tirages";
 
   return (
     <nav className="hidden items-center gap-6 text-base font-medium md:flex">
@@ -30,6 +31,14 @@ export function HeaderNav() {
         className={isGalleries ? "underline decoration-1 underline-offset-4" : ""}
       >
         Galeries photos
+      </Link>
+
+      <Link
+        href="/tirages"
+        aria-current={isPrints ? "page" : undefined}
+        className={isPrints ? "underline decoration-1 underline-offset-4" : ""}
+      >
+        Tirages
       </Link>
 
       <div
