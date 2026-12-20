@@ -20,11 +20,11 @@ export const printPaper: {
   description:
     "Papier Fine Art 100 % coton au blanc éclatant, le Photo Rag® Bright White de Hahnemühle offre une texture douce et subtile, idéale pour sublimer vos photographies. Son couchage mat garantit des couleurs éclatantes, des noirs profonds et une restitution exceptionnelle des détails et des contrastes. Il satisfait aux exigences les plus élevées en matière de conservation et convient parfaitement pour la reproduction de photographies et d’œuvres d’art Fine Art.\nImprimé en France (Paris) par le laboratoire photo Picto",
   pricesEuros: {
-    "20x30": 13.67,
-    "30x45": 23.90,
-    "40x60": 38.23,
-    "50x75": 56.64,
-    "60x90": 79.14,
+    "20x30": 20.67,
+    "30x45": 30.90,
+    "40x60": 45.23,
+    "50x75": 63.64,
+    "60x90": 88.14,
   },
 };
 

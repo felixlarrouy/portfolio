@@ -13,8 +13,8 @@ type Props = {
 type Orientation = "landscape" | "portrait";
 
 const orientations: { id: Orientation; label: string }[] = [
-  { id: "landscape", label: "Paysage" },
-  { id: "portrait", label: "Portrait" },
+  { id: "landscape", label: "Format Paysage" },
+  { id: "portrait", label: "Format Portrait" },
 ];
 
 const currency = new Intl.NumberFormat("fr-FR", {
