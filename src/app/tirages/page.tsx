@@ -31,7 +31,7 @@ export default function PrintsPage() {
 
       <section
         aria-label="Photographies disponibles en tirage"
-        className="relative left-1/2 grid w-screen -translate-x-1/2 grid-cols-1 gap-x-7 gap-y-8 px-4 sm:grid-cols-2 md:px-8 lg:gap-y-12"
+        className="relative left-1/2 grid w-screen -translate-x-1/2 grid-cols-1 gap-x-7 gap-y-8 px-4 sm:grid-cols-3 md:px-8 lg:gap-y-12"
       >
         {printArtworks.map((artwork, index) => (
           <article key={artwork.slug} className="min-w-0">
@@ -45,7 +45,7 @@ export default function PrintsPage() {
                 alt={artwork.title}
                 fill
                 loading={index === 0 ? "eager" : "lazy"}
-                sizes="(min-width: 640px) 46vw, calc(100vw - 32px)"
+                sizes="(min-width: 640px) 30vw, calc(100vw - 32px)"
                 className="object-cover"
               />
             </Link>
