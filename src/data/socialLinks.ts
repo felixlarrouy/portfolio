@@ -10,4 +10,8 @@ export const socialLinks = {
     text: "@",
     address: "felix.larrouy@gmail.com",
   },
+  whatsapp: {
+    phone: "33665921110",
+    label: "WhatsApp",
+  },
 } as const;

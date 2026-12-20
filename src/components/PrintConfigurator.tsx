@@ -71,20 +71,18 @@ export function PrintConfigurator({ artwork }: Props) {
       : `À partir de ${currency.format(startingPrice)}`;
 
   const priceLabel = price === null ? "À renseigner" : currency.format(price);
-  const subject = `Demande de devis — ${title}`;
-  const body = [
-    "Bonjour Félix,",
+  const message = [
+    "Salut Félix !",
     "",
-    "Je souhaiterais recevoir un devis pour le tirage suivant :",
+    "Je souhaiterais commander le tirage suivant :",
     `Photographie : ${title}`,
-    `Papier : ${printPaper.name}`,
     `Format du papier : ${paperDimensions.width} × ${paperDimensions.height} cm`,
     `Marge blanche choisie : ${safeMargin === 0 ? "aucune" : `${safeMargin} cm sur chaque côté`}`,
-    `Estimation affichée : ${priceLabel}`,
+    `Prix affiché : ${priceLabel}`,
     "",
     "Merci !",
   ].join("\n");
-  const requestUrl = `${socialLinks.email.href}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const requestUrl = `https://wa.me/${socialLinks.whatsapp.phone}?text=${encodeURIComponent(message)}`;
 
   return (
     <div className="space-y-8">
@@ -261,13 +259,15 @@ export function PrintConfigurator({ artwork }: Props) {
             ) : (
               <a
                 href={requestUrl}
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex min-h-12 w-full items-center justify-center border border-black bg-black px-5 py-3 text-sm text-white transition-colors hover:bg-white hover:text-black"
               >
-                Demander un devis
+                Demande d'info via Whatsapp
               </a>
             )}
             <p className="text-center text-xs text-neutral-500">
-              Votre email s&apos;ouvrira avec ces détails. Aucune commande ni paiement.
+              WhatsApp s&apos;ouvrira avec votre message prérempli. Aucune commande ni paiement.
             </p>
           </div>
         </section>
