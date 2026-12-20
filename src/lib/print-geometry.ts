@@ -7,8 +7,6 @@ export type PrintGeometry = {
   photoHeight: number;
   photoLeft: number;
   photoTop: number;
-  extraHorizontalSpace: number;
-  extraVerticalSpace: number;
 };
 
 export function getPrintGeometry(
@@ -30,22 +28,14 @@ export function getPrintGeometry(
     throw new Error("Les dimensions de la photo, du papier et des marges doivent être valides.");
   }
 
-  const scale = Math.min(availableWidth / sourceWidth, availableHeight / sourceHeight);
-  const photoWidth = sourceWidth * scale;
-  const photoHeight = sourceHeight * scale;
-  const extraHorizontalSpace = availableWidth - photoWidth;
-  const extraVerticalSpace = availableHeight - photoHeight;
-
   return {
     paperWidth,
     paperHeight,
     availableWidth,
     availableHeight,
-    photoWidth,
-    photoHeight,
-    photoLeft: margin + extraHorizontalSpace / 2,
-    photoTop: margin + extraVerticalSpace / 2,
-    extraHorizontalSpace,
-    extraVerticalSpace,
+    photoWidth: availableWidth,
+    photoHeight: availableHeight,
+    photoLeft: margin,
+    photoTop: margin,
   };
 }

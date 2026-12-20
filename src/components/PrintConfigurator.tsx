@@ -1,11 +1,11 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useState } from "react";
 import { socialLinks } from "@/data/socialLinks";
 import {
   getPrintPrice,
+  getStartingPrintPrice,
   printFormats,
   printPaper,
   type PrintFormat,
@@ -37,6 +37,7 @@ export function PrintConfigurator({ artwork }: Props) {
   const [selectedFormatId, setSelectedFormatId] = useState<PrintFormat["id"]>(
     printFormats[0].id,
   );
+  const [hasChangedFormat, setHasChangedFormat] = useState(false);
   const [margin, setMargin] = useState(0);
   const [photoUnavailable, setPhotoUnavailable] = useState(false);
 
@@ -60,6 +61,14 @@ export function PrintConfigurator({ artwork }: Props) {
     safeMargin,
   );
   const price = getPrintPrice(selectedFormatId);
+  const startingPrice = getStartingPrintPrice();
+  const displayedPrice = hasChangedFormat
+    ? price === null
+      ? "Prix sur demande"
+      : currency.format(price)
+    : startingPrice === null
+      ? "Prix sur demande"
+      : `À partir de ${currency.format(startingPrice)}`;
 
   const priceLabel = price === null ? "À renseigner" : currency.format(price);
   const subject = `Demande de devis — ${title}`;
@@ -79,10 +88,9 @@ export function PrintConfigurator({ artwork }: Props) {
 
   return (
     <div className="space-y-8">
-
       <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(20rem,0.9fr)] lg:gap-14">
-        <figure className="lg:sticky lg:top-8">
-          <div className="relative h-[min(72vh,56rem)] min-h-[20rem] w-full bg-neutral-50">
+        <figure className="space-y-3 lg:sticky lg:top-8">
+          <div className="relative flex min-h-[10rem] items-start justify-center px-5">
             {photoUnavailable ? (
               <p
                 className="absolute inset-0 flex items-center justify-center px-6 text-center text-sm text-neutral-600"
@@ -91,36 +99,57 @@ export function PrintConfigurator({ artwork }: Props) {
                 Cette photographie est momentanément indisponible.
               </p>
             ) : (
-              <Image
-                src={photo.src}
-                alt={title}
-                fill
-                loading="eager"
-                sizes="(min-width: 1024px) 55vw, 100vw"
-                className="object-contain"
-                onError={() => setPhotoUnavailable(true)}
-              />
+              <div
+                className="shrink-0 bg-neutral-900 p-2 shadow-xl"
+                style={{
+                  width: `min(100%, 560px, ${(paperDimensions.width / paperDimensions.height) * 60}vh)`,
+                }}
+              >
+                <div
+                  className="relative w-full overflow-hidden bg-white"
+                  style={{
+                    aspectRatio: `${paperDimensions.width} / ${paperDimensions.height}`,
+                  }}
+                >
+                  <div
+                    className="absolute"
+                    style={{
+                      left: `${(geometry.photoLeft / paperDimensions.width) * 100}%`,
+                      top: `${(geometry.photoTop / paperDimensions.height) * 100}%`,
+                      width: `${(geometry.photoWidth / paperDimensions.width) * 100}%`,
+                      height: `${(geometry.photoHeight / paperDimensions.height) * 100}%`,
+                    }}
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={title}
+                      fill
+                      loading="eager"
+                      sizes="(min-width: 1024px) 45vw, 90vw"
+                      className="object-cover"
+                      onError={() => setPhotoUnavailable(true)}
+                    />
+                  </div>
+                </div>
+              </div>
             )}
           </div>
+          <figcaption className="text-center text-xs text-neutral-500">
+            Simulation du tirage avec cadre ; le cadre n&apos;est pas inclus.
+          </figcaption>
         </figure>
 
         <section className="space-y-8" aria-label="Options du tirage">
           <header className="space-y-3">
             <h1 className="text-4xl md:text-5xl">{title}</h1>
-            <p className="text-sm text-neutral-500">
-              Impression en France par le laboratoire photo Picto.
+            <p className="text-2xl md:text-3xl">
+              {displayedPrice}
             </p>
           </header>
 
           <div className="space-y-5 border-y border-neutral-200 py-6">
-            <div className="space-y-2">
-              <h2 className="text-sm font-medium">{printPaper.name}</h2>
-              <p className="text-sm leading-6 text-neutral-600">
-                {printPaper.description}
-              </p>
-            </div>
             <fieldset className="space-y-3">
-              <legend className="text-sm">Format du papier</legend>
+              <legend className="text-lg">Format du papier</legend>
               <p className="text-xs text-neutral-500">
                 Dimensions finales, marges blanches comprises.
               </p>
@@ -137,6 +166,7 @@ export function PrintConfigurator({ artwork }: Props) {
                     photo.width >= photo.height,
                   );
                   setSelectedFormatId(formatId);
+                  setHasChangedFormat(true);
                   setMargin((current) =>
                     current * 2 >= Math.min(dimensions.width, dimensions.height)
                       ? 0
@@ -165,7 +195,7 @@ export function PrintConfigurator({ artwork }: Props) {
                 Marge blanche
               </label>
               <p className="text-xs text-neutral-500">
-                Même largeur sur les quatre côtés ; comprise dans le format du papier.
+                Même largeur sur les quatre côtés ; comprise dans le format du papier. Peut nécessiter un léger recadrage de la photo.
               </p>
               <div className="relative pt-7">
                 <output
@@ -186,11 +216,17 @@ export function PrintConfigurator({ artwork }: Props) {
                   aria-valuetext={`${safeMargin} cm`}
                   className="min-h-11 w-full accent-black"
                 />
+                <div className="-mt-2 flex justify-between text-xs text-neutral-500">
+                  <span>0 cm</span>
+                  <span>{maxMargin} cm</span>
+                </div>
               </div>
-              <div className="flex justify-between text-xs text-neutral-500">
-                <span>0 cm</span>
-                <span>{maxMargin} cm</span>
-              </div>
+            </div>
+            <div className="space-y-2 border-t border-neutral-200 pt-5">
+              <h2 className="text-lg font-medium">{printPaper.name}</h2>
+              <p className="text-sm leading-6 text-neutral-600">
+                {printPaper.description}
+              </p>
             </div>
           </div>
 
@@ -212,43 +248,6 @@ export function PrintConfigurator({ artwork }: Props) {
                 </p>
               </div>
             </div>
-
-            <div className="flex min-h-48 items-center justify-center bg-neutral-100 px-5 py-7">
-              <div
-                className="relative shrink-0 bg-neutral-900 p-2 shadow-xl"
-                style={{
-                  width: `min(100%, ${Math.min(360, (paperDimensions.width / paperDimensions.height) * 280)}px)`,
-                }}
-              >
-                <div
-                  className="relative w-full overflow-hidden bg-white"
-                  style={{
-                    aspectRatio: `${paperDimensions.width} / ${paperDimensions.height}`,
-                  }}
-                >
-                  <div
-                    className="absolute"
-                    style={{
-                      left: `${(geometry.photoLeft / paperDimensions.width) * 100}%`,
-                      top: `${(geometry.photoTop / paperDimensions.height) * 100}%`,
-                      width: `${(geometry.photoWidth / paperDimensions.width) * 100}%`,
-                      height: `${(geometry.photoHeight / paperDimensions.height) * 100}%`,
-                    }}
-                  >
-                    <Image
-                      src={photo.src}
-                      alt=""
-                      fill
-                      sizes="(min-width: 1024px) 30vw, 80vw"
-                      className="object-contain"
-                    />
-                  </div>
-                </div>
-              </div>
-            </div>
-            <p className="text-xs text-neutral-500">
-              Cadre de présentation simulé ; non inclus dans le tirage ni dans le tarif.
-            </p>
 
             {photoUnavailable ? (
               <p className="text-sm text-red-700" role="alert">
