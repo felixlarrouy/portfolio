@@ -225,7 +225,12 @@ export function PrintConfigurator({ artwork }: Props) {
             <div className="space-y-2 border-t border-neutral-200 pt-5">
               <h2 className="text-lg font-medium">{printPaper.name}</h2>
               <p className="text-sm leading-6 text-neutral-600">
-                {printPaper.description}
+                <span className="block">
+                  {printPaper.description.split("\n")[0]}
+                </span>
+                <span className="mt-2 block">
+                  {printPaper.description.split("\n").slice(1).join("\n")}
+                </span>
               </p>
             </div>
           </div>

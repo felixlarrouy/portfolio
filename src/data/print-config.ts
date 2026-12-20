@@ -18,7 +18,7 @@ export const printPaper: {
 } = {
   name: "Tirage sur papier Fine Art Hahnemühle Bright White 310g",
   description:
-    "Papier Fine Art 100 % coton au blanc éclatant, le Photo Rag® Bright White de Hahnemühle offre une texture douce et subtile, idéale pour sublimer vos photographies. Son couchage mat garantit des couleurs éclatantes, des noirs profonds et une restitution exceptionnelle des détails et des contrastes. Il satisfait aux exigences les plus élevées en matière de conservation et convient parfaitement pour la reproduction de photographies et d’œuvres d’art Fine Art. ",
+    "Papier Fine Art 100 % coton au blanc éclatant, le Photo Rag® Bright White de Hahnemühle offre une texture douce et subtile, idéale pour sublimer vos photographies. Son couchage mat garantit des couleurs éclatantes, des noirs profonds et une restitution exceptionnelle des détails et des contrastes. Il satisfait aux exigences les plus élevées en matière de conservation et convient parfaitement pour la reproduction de photographies et d’œuvres d’art Fine Art.\nImprimé en France (Paris) par le laboratoire photo Picto",
   pricesEuros: {
     "20x30": 13.67,
     "30x45": 23.90,
