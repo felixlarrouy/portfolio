@@ -2009,6 +2009,499 @@
   ],
   "tirages": [
     {
+      "src": "/images/tirages/aiguille-du-fruit.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/aiguille-du-fruit.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/aiguille-du-fruit-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/aiguille-du-rateau.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/aiguille-du-rateau.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/aiguille-du-rateau-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/argentière.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/argentière.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/argentière-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/biquettes.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/biquettes.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/biquettes-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/bivouac.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/bivouac.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/bivouac-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/chapelle.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/chapelle.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/chapelle-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/col de chérel.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/col de chérel.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/col de chérel-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/compagnons.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/compagnons.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/compagnons-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/contemplation.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/contemplation.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/contemplation-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/courmayeur.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/courmayeur.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/courmayeur-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/glacier.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/glacier.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/glacier-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/gorafe-2.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/gorafe-2.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/gorafe-2-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/gorafe.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/gorafe.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/gorafe-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/hauklandstranda.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/hauklandstranda.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/hauklandstranda-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/henningsvær.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/henningsvær.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/henningsvær-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/heure-doré.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/heure-doré.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/heure-doré-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/jonction.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/jonction.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/jonction-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/lofoten.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/lofoten.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/lofoten-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/lunaire.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/lunaire.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/lunaire-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/margériaz.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/margériaz.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/margériaz-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/mont-blanc.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/mont-blanc.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/mont-blanc-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/nuit-étoilée.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/nuit-étoilée.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/nuit-étoilée-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/poudreuse.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/poudreuse.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/poudreuse-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/refuge-cai-uget.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/refuge-cai-uget.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/refuge-cai-uget-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/refuge-du-saut.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/refuge-du-saut.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/refuge-du-saut-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/refuge-robert-blanc.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/refuge-robert-blanc.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/refuge-robert-blanc-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/reinebringen.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/reinebringen.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/reinebringen-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/rifugio-elisabetta.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/rifugio-elisabetta.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/rifugio-elisabetta-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/rifugio-maison-vieille.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/rifugio-maison-vieille.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/rifugio-maison-vieille-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/roche-parstire.webp",
       "width": 2048,
       "height": 1365,
@@ -2022,6 +2515,142 @@
           "src": "/images-thumbnails/tirages/roche-parstire-1280.webp",
           "width": 1280,
           "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/sambuy.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/sambuy.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/sambuy-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/senja.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/senja.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/senja-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/skieur.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/skieur.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/skieur-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/sognefjellsvegen.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/sognefjellsvegen.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/sognefjellsvegen-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/tour-du-mont-blanc.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/tour-du-mont-blanc.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/tour-du-mont-blanc-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/trélod.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/trélod.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/trélod-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/unisson.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/unisson.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/unisson-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/vestvågøy.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/vestvågøy.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/vestvågøy-1280.webp",
+          "width": 1280,
+          "height": 1920
         }
       ]
     }
