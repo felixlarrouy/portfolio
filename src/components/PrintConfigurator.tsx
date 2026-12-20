@@ -149,7 +149,7 @@ export function PrintConfigurator({ artwork }: Props) {
 
           <div className="space-y-5 border-y border-neutral-200 py-6">
             <fieldset className="space-y-3">
-              <legend className="text-lg">Format du papier</legend>
+              <legend className="text-lg font-medium">Format du papier</legend>
               <p className="text-xs text-neutral-500">
                 Dimensions finales, marges blanches comprises.
               </p>
@@ -191,7 +191,7 @@ export function PrintConfigurator({ artwork }: Props) {
             </fieldset>
 
             <div className="space-y-3">
-              <label htmlFor="print-margin" className="block text-sm">
+              <label htmlFor="print-margin" className="block text-lg font-medium">
                 Marge blanche
               </label>
               <p className="text-xs text-neutral-500">
