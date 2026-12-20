@@ -247,7 +247,7 @@ export function PrintConfigurator({ artwork }: Props) {
                 </p>
               </div>
               <div className="shrink-0 text-right">
-                <p className="text-xs text-neutral-500">Estimation</p>
+                <p className="text-xs text-neutral-500">Prix TTC, frais de port inclus</p>
                 <p className="mt-1 text-xl">
                   {price === null ? "Sur demande" : currency.format(price)}
                 </p>

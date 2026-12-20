@@ -9,7 +9,8 @@ export const printFormats = [
 export type PrintFormat = (typeof printFormats)[number];
 export type PrintFormatId = PrintFormat["id"];
 
-export const salePriceMultiplier = 2.5;
+export const salePriceMultiplier = 3;
+export const shippingPriceEuros = 7;
 
 export const printPaper: {
   name: string;
@@ -20,17 +21,20 @@ export const printPaper: {
   description:
     "Papier Fine Art 100 % coton au blanc éclatant, le Photo Rag® Bright White de Hahnemühle offre une texture douce et subtile, idéale pour sublimer vos photographies. Son couchage mat garantit des couleurs éclatantes, des noirs profonds et une restitution exceptionnelle des détails et des contrastes. Il satisfait aux exigences les plus élevées en matière de conservation et convient parfaitement pour la reproduction de photographies et d’œuvres d’art Fine Art.\nImprimé en France (Paris) par le laboratoire photo Picto",
   pricesEuros: {
-    "20x30": 20.67,
-    "30x45": 30.90,
-    "40x60": 45.23,
-    "50x75": 63.64,
-    "60x90": 88.14,
+    "20x30": 13.67,
+    "30x45": 23.90,
+    "40x60": 38.23,
+    "50x75": 56.64,
+    "60x90": 79.14,
   },
 };
 
 export function getPrintPrice(formatId: PrintFormatId): number | null {
   if (!Number.isFinite(salePriceMultiplier) || salePriceMultiplier <= 0) {
     throw new Error("Le coefficient multiplicateur doit être un nombre positif.");
+  }
+  if (!Number.isFinite(shippingPriceEuros) || shippingPriceEuros < 0) {
+    throw new Error("Les frais de port doivent être un montant positif exprimé en euros.");
   }
 
   const basePriceEuros = printPaper.pricesEuros[formatId];
@@ -40,7 +44,7 @@ export function getPrintPrice(formatId: PrintFormatId): number | null {
     throw new Error("Le prix de base doit être un montant positif exprimé en euros.");
   }
 
-  const salePrice = basePriceEuros * salePriceMultiplier;
+  const salePrice = basePriceEuros * salePriceMultiplier + shippingPriceEuros;
   return Math.ceil(salePrice);
 }
 
