@@ -2349,17 +2349,17 @@
       ]
     },
     {
-      "src": "/images/tirages/heure-doré.webp",
+      "src": "/images/tirages/heure-dorée.webp",
       "width": 1600,
       "height": 2400,
       "srcSet": [
         {
-          "src": "/images-thumbnails/tirages/heure-doré.webp",
+          "src": "/images-thumbnails/tirages/heure-dorée.webp",
           "width": 640,
           "height": 960
         },
         {
-          "src": "/images-thumbnails/tirages/heure-doré-1280.webp",
+          "src": "/images-thumbnails/tirages/heure-dorée-1280.webp",
           "width": 1280,
           "height": 1920
         }
