@@ -1,7 +1,8 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import dynamic from "next/dynamic";
+import { useState, type ComponentProps } from "react";
 import { socialLinks } from "@/data/socialLinks";
 import {
   getPrintPrice,
@@ -12,6 +13,27 @@ import {
 } from "@/data/print-config";
 import type { PrintArtwork } from "@/data/print-photos";
 import { getPrintGeometry } from "@/lib/print-geometry";
+
+import "yet-another-react-lightbox/styles.css";
+
+const Lightbox = dynamic(
+  async () => {
+    const [lightboxModule, { default: Fullscreen }, { default: Zoom }] =
+      await Promise.all([
+        import("yet-another-react-lightbox"),
+        import("yet-another-react-lightbox/plugins/fullscreen"),
+        import("yet-another-react-lightbox/plugins/zoom"),
+      ]);
+    const LightboxComponent = lightboxModule.default;
+
+    return function LazyLightbox(
+      props: ComponentProps<typeof LightboxComponent>,
+    ) {
+      return <LightboxComponent {...props} plugins={[Fullscreen, Zoom]} />;
+    };
+  },
+  { ssr: false },
+);
 
 type Props = {
   artwork: PrintArtwork;
@@ -40,6 +62,7 @@ export function PrintConfigurator({ artwork }: Props) {
   const [hasChangedFormat, setHasChangedFormat] = useState(false);
   const [margin, setMargin] = useState(0);
   const [photoUnavailable, setPhotoUnavailable] = useState(false);
+  const [isPhotoEnlarged, setIsPhotoEnlarged] = useState(false);
 
   const { photo, title } = artwork;
   const selectedFormat =
@@ -119,15 +142,22 @@ export function PrintConfigurator({ artwork }: Props) {
                       height: `${(geometry.photoHeight / paperDimensions.height) * 100}%`,
                     }}
                   >
-                    <Image
-                      src={photo.src}
-                      alt={title}
-                      fill
-                      loading="eager"
-                      sizes="(min-width: 1024px) 45vw, 90vw"
-                      className="object-cover"
-                      onError={() => setPhotoUnavailable(true)}
-                    />
+                    <button
+                      type="button"
+                      aria-label={`Agrandir la photographie : ${title}`}
+                      onClick={() => setIsPhotoEnlarged(true)}
+                      className="absolute inset-0 block w-full cursor-pointer"
+                    >
+                      <Image
+                        src={photo.src}
+                        alt={title}
+                        fill
+                        loading="eager"
+                        sizes="(min-width: 1024px) 45vw, 90vw"
+                        className="object-cover"
+                        onError={() => setPhotoUnavailable(true)}
+                      />
+                    </button>
                   </div>
                 </div>
               </div>
@@ -273,6 +303,21 @@ export function PrintConfigurator({ artwork }: Props) {
           </div>
         </section>
       </div>
+      {isPhotoEnlarged && (
+        <Lightbox
+          slides={[{ src: photo.src, alt: title, width: photo.width, height: photo.height }]}
+          open
+          close={() => setIsPhotoEnlarged(false)}
+          controller={{
+            closeOnBackdropClick: true,
+            closeOnPullDown: true,
+          }}
+          render={{
+            buttonPrev: () => null,
+            buttonNext: () => null,
+          }}
+        />
+      )}
     </div>
   );
 }
