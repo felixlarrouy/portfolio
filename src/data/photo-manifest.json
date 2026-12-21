@@ -2043,6 +2043,23 @@
       ]
     },
     {
+      "src": "/images/tirages/ambrevetta.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/ambrevetta.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/ambrevetta-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/argentière.webp",
       "width": 2400,
       "height": 1600,
@@ -2158,6 +2175,23 @@
           "src": "/images-thumbnails/tirages/col de chérel-1280.webp",
           "width": 1280,
           "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/combe.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/combe.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/combe-1280.webp",
+          "width": 1280,
+          "height": 1920
         }
       ]
     },
