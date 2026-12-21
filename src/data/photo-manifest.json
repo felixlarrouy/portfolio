@@ -2060,6 +2060,23 @@
       ]
     },
     {
+      "src": "/images/tirages/barques.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/barques.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/barques-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/biquettes.webp",
       "width": 1600,
       "height": 2400,
@@ -2088,6 +2105,23 @@
         },
         {
           "src": "/images-thumbnails/tirages/bivouac-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/cerces.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/cerces.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/cerces-1280.webp",
           "width": 1280,
           "height": 853
         }
@@ -2175,6 +2209,23 @@
           "src": "/images-thumbnails/tirages/courmayeur-1280.webp",
           "width": 1280,
           "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/emosson.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/emosson.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/emosson-1280.webp",
+          "width": 1280,
+          "height": 853
         }
       ]
     },
@@ -2281,6 +2332,23 @@
       ]
     },
     {
+      "src": "/images/tirages/impérial.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/impérial.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/impérial-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/jonction.webp",
       "width": 1600,
       "height": 2400,
@@ -2349,6 +2417,23 @@
       ]
     },
     {
+      "src": "/images/tirages/méribel.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/méribel.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/tirages/méribel-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/mont-blanc.webp",
       "width": 2400,
       "height": 1600,
@@ -2379,6 +2464,23 @@
           "src": "/images-thumbnails/tirages/nuit-étoilée-1280.webp",
           "width": 1280,
           "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/pause-café.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/pause-café.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/pause-café-1280.webp",
+          "width": 1280,
+          "height": 1920
         }
       ]
     },
@@ -2570,6 +2672,23 @@
       ]
     },
     {
+      "src": "/images/tirages/snowboarder.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/snowboarder.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/snowboarder-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
       "src": "/images/tirages/sognefjellsvegen.webp",
       "width": 2400,
       "height": 1600,
@@ -2649,6 +2768,23 @@
         },
         {
           "src": "/images-thumbnails/tirages/vestvågøy-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/tirages/veyrier.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/tirages/veyrier.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/tirages/veyrier-1280.webp",
           "width": 1280,
           "height": 1920
         }
