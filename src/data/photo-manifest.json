@@ -341,40 +341,6 @@
       ]
     },
     {
-      "src": "/images/home/25.webp",
-      "width": 1600,
-      "height": 2400,
-      "srcSet": [
-        {
-          "src": "/images-thumbnails/home/25.webp",
-          "width": 640,
-          "height": 960
-        },
-        {
-          "src": "/images-thumbnails/home/25-1280.webp",
-          "width": 1280,
-          "height": 1920
-        }
-      ]
-    },
-    {
-      "src": "/images/home/26.webp",
-      "width": 1600,
-      "height": 2400,
-      "srcSet": [
-        {
-          "src": "/images-thumbnails/home/26.webp",
-          "width": 640,
-          "height": 960
-        },
-        {
-          "src": "/images-thumbnails/home/26-1280.webp",
-          "width": 1280,
-          "height": 1920
-        }
-      ]
-    },
-    {
       "src": "/images/home/27.webp",
       "width": 1600,
       "height": 2400,
@@ -643,23 +609,6 @@
           "src": "/images-thumbnails/home/42-1280.webp",
           "width": 1280,
           "height": 853
-        }
-      ]
-    },
-    {
-      "src": "/images/home/43.webp",
-      "width": 1600,
-      "height": 2400,
-      "srcSet": [
-        {
-          "src": "/images-thumbnails/home/43.webp",
-          "width": 640,
-          "height": 960
-        },
-        {
-          "src": "/images-thumbnails/home/43-1280.webp",
-          "width": 1280,
-          "height": 1920
         }
       ]
     },
@@ -1344,23 +1293,6 @@
       ]
     },
     {
-      "src": "/images/home/84.webp",
-      "width": 2400,
-      "height": 1600,
-      "srcSet": [
-        {
-          "src": "/images-thumbnails/home/84.webp",
-          "width": 640,
-          "height": 427
-        },
-        {
-          "src": "/images-thumbnails/home/84-1280.webp",
-          "width": 1280,
-          "height": 853
-        }
-      ]
-    },
-    {
       "src": "/images/home/85.webp",
       "width": 2400,
       "height": 1600,
@@ -1820,23 +1752,6 @@
       ]
     },
     {
-      "src": "/images/home/DSC02854.webp",
-      "width": 1600,
-      "height": 2400,
-      "srcSet": [
-        {
-          "src": "/images-thumbnails/home/DSC02854.webp",
-          "width": 640,
-          "height": 960
-        },
-        {
-          "src": "/images-thumbnails/home/DSC02854-1280.webp",
-          "width": 1280,
-          "height": 1920
-        }
-      ]
-    },
-    {
       "src": "/images/home/DSC02861.webp",
       "width": 1600,
       "height": 2400,
@@ -2001,6 +1916,142 @@
         },
         {
           "src": "/images-thumbnails/home/DSC03039-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/ambrevetta.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/ambrevetta.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/ambrevetta-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/bivouac.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/bivouac.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/bivouac-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/cerces.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/cerces.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/cerces-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/combe.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/combe.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/combe-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/courmayeur.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/courmayeur.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/courmayeur-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/henningsvær.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/henningsvær.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/henningsvær-1280.webp",
+          "width": 1280,
+          "height": 853
+        }
+      ]
+    },
+    {
+      "src": "/images/home/margériaz.webp",
+      "width": 1600,
+      "height": 2400,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/margériaz.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/images-thumbnails/home/margériaz-1280.webp",
+          "width": 1280,
+          "height": 1920
+        }
+      ]
+    },
+    {
+      "src": "/images/home/sognefjellsvegen.webp",
+      "width": 2400,
+      "height": 1600,
+      "srcSet": [
+        {
+          "src": "/images-thumbnails/home/sognefjellsvegen.webp",
+          "width": 640,
+          "height": 427
+        },
+        {
+          "src": "/images-thumbnails/home/sognefjellsvegen-1280.webp",
           "width": 1280,
           "height": 853
         }
