@@ -9,10 +9,19 @@ export const metadata: Metadata = {
     "Découvrez une sélection de photographies de montagne disponibles en tirage d'art.",
 };
 
-export default function PrintsPage() {
+type PageProps = {
+  searchParams: Promise<{ orientation?: string | string[] }>;
+};
+
+export default async function PrintsPage({ searchParams }: PageProps) {
+  const { orientation } = await searchParams;
   const startingPrice = getStartingPrintPrice();
 
   return (
-    <PrintsGallery artworks={printArtworks} startingPrice={startingPrice} />
+    <PrintsGallery
+      artworks={printArtworks}
+      startingPrice={startingPrice}
+      initialOrientation={orientation === "portrait" ? "portrait" : "landscape"}
+    />
   );
 }

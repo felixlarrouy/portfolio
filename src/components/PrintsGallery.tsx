@@ -2,12 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useState, type KeyboardEvent } from "react";
 import type { PrintArtwork } from "@/data/print-photos";
 
 type Props = {
   artworks: PrintArtwork[];
   startingPrice: number | null;
+  initialOrientation: Orientation;
 };
 
 type Orientation = "landscape" | "portrait";
@@ -23,13 +25,28 @@ const currency = new Intl.NumberFormat("fr-FR", {
   maximumFractionDigits: 0,
 });
 
-export function PrintsGallery({ artworks, startingPrice }: Props) {
-  const [orientation, setOrientation] = useState<Orientation>("landscape");
+export function PrintsGallery({
+  artworks,
+  startingPrice,
+  initialOrientation,
+}: Props) {
+  const router = useRouter();
+  const [orientation, setOrientation] = useState<Orientation>(initialOrientation);
   const visibleArtworks = artworks.filter((artwork) =>
     orientation === "landscape"
       ? artwork.photo.width >= artwork.photo.height
       : artwork.photo.width < artwork.photo.height,
   );
+
+  function selectOrientation(nextOrientation: Orientation) {
+    setOrientation(nextOrientation);
+    router.replace(
+      nextOrientation === "portrait"
+        ? "/tirages?orientation=portrait"
+        : "/tirages",
+      { scroll: false },
+    );
+  }
 
   function handleTabKeyDown(event: KeyboardEvent<HTMLButtonElement>) {
     const currentIndex = orientations.findIndex((tab) => tab.id === orientation);
@@ -47,7 +64,7 @@ export function PrintsGallery({ artworks, startingPrice }: Props) {
 
     if (nextIndex !== undefined) {
       event.preventDefault();
-      setOrientation(orientations[nextIndex].id);
+      selectOrientation(orientations[nextIndex].id);
       document.getElementById(`prints-tab-${orientations[nextIndex].id}`)?.focus();
     }
   }
@@ -77,7 +94,7 @@ export function PrintsGallery({ artworks, startingPrice }: Props) {
               aria-selected={orientation === tab.id}
               aria-controls="prints-panel"
               tabIndex={orientation === tab.id ? 0 : -1}
-              onClick={() => setOrientation(tab.id)}
+              onClick={() => selectOrientation(tab.id)}
               onKeyDown={handleTabKeyDown}
               className={`min-h-11 border-b-2 px-4 py-2 text-sm transition-colors ${
                 orientation === tab.id
@@ -102,7 +119,7 @@ export function PrintsGallery({ artworks, startingPrice }: Props) {
           {visibleArtworks.map((artwork, index) => (
             <article key={artwork.slug} className="min-w-0">
               <Link
-                href={`/tirages/${artwork.slug}`}
+                href={`/tirages/${artwork.slug}?orientation=${orientation}`}
                 className="relative block w-full overflow-hidden border-3 border-black"
                 style={{
                   aspectRatio: `${artwork.photo.width} / ${artwork.photo.height}`,
@@ -126,7 +143,7 @@ export function PrintsGallery({ artworks, startingPrice }: Props) {
                       : `À partir de ${currency.format(startingPrice)}`}
                   </p>
                   <Link
-                    href={`/tirages/${artwork.slug}`}
+                    href={`/tirages/${artwork.slug}?orientation=${orientation}`}
                     className="inline-flex min-h-11 items-center border-b border-neutral-400 py-2 text-sm transition-colors hover:border-black"
                   >
                     Voir les options
