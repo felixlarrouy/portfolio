@@ -29,5 +29,9 @@ export default async function PrintArtworkPage({ params }: PageProps) {
 
   if (!artwork) notFound();
 
-  return <PrintConfigurator artwork={artwork} />;
+  return (
+    <div className="relative left-1/2 w-[calc(100vw-3rem)] max-w-none -translate-x-1/2">
+      <PrintConfigurator artwork={artwork} />
+    </div>
+  );
 }

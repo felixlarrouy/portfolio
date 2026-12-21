@@ -48,6 +48,7 @@ export function PrintConfigurator({ artwork }: Props) {
     selectedFormat,
     photo.width >= photo.height,
   );
+  const maxImageHeight = photo.width >= photo.height ? 60 : 80;
   const maxMargin = Math.min(
     10,
     Math.ceil(Math.min(paperDimensions.width, paperDimensions.height) / 2) - 1,
@@ -100,7 +101,7 @@ export function PrintConfigurator({ artwork }: Props) {
               <div
                 className="shrink-0 bg-neutral-900 p-2 shadow-xl"
                 style={{
-                  width: `min(100%, 560px, ${(paperDimensions.width / paperDimensions.height) * 60}vh)`,
+                  width: `min(100%, 800px, ${(paperDimensions.width / paperDimensions.height) * maxImageHeight}vh)`,
                 }}
               >
                 <div
